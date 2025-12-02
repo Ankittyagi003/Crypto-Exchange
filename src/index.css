@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white;
+  }
+}
+
+@layer components {
+  .gradient-emerald {
+    @apply bg-gradient-to-r from-emerald-400 to-emerald-500;
+  }
+
+  .gradient-dark {
+    @apply bg-gradient-to-b from-gray-900 via-gray-900 to-gray-800;
+  }
+}
